@@ -1,0 +1,524 @@
+/* Header y footer*/
+/* Header Styling */
+header {
+    grid-area: header; 
+    background-color: #007bff;
+    color: #ffffff;
+    padding: 1rem 2rem;
+    display: grid;
+    grid-template-columns: 1.65fr 1fr 1fr;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 1.8rem;
+    margin: 0;
+    font-weight: bold;
+}
+
+header nav {
+    display: flex;
+    gap: 1rem;
+}
+
+header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: #d9d9d9;
+}
+/* Main Content Styling */
+.login-main {
+    grid-area: main; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    min-height: 105%; 
+    padding: 2rem;
+    background-color: #f4f4f4;
+}
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General Layout con Grid */
+body {
+    display: grid;
+    grid-template-rows: auto 1fr auto; 
+    grid-template-areas: 
+        "header"
+        "main"
+        "footer";
+    min-height: 100vh; 
+
+}
+
+/* Form Container */
+.form-login {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+/* Form Title */
+.form-login h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #444;
+    font-size: 1.8rem;
+}
+
+/* Labels and Inputs */
+.form-login label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-login input {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.form-login input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Error Message */
+.form-login p {
+    color: #d9534f;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+/* Button Styling */
+.form-login button {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form-login button:hover {
+    background-color: #0056b3;
+}
+
+
+/* Centered Layout */
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor principal de la lista de tareas */
+.task-list-container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Título de la lista de tareas */
+.task-list-title {
+    text-align: center;
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Tabla de tareas */
+.task-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+.task-header {
+    background-color: #007bff;
+    color: white;
+    text-align: left;
+    padding: 10px;
+}
+
+.task-row:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.task-row:hover {
+    background-color: #ddd;
+}
+
+.task-id, .task-title, .task-description, .task-status, .task-actions {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.task-actions {
+    text-align: center;
+}
+
+.task-edit, .task-delete {
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 5px;
+    display: inline-block;
+}
+
+.task-edit {
+    background-color: #28a745;
+    color: white;
+}
+
+.task-delete {
+    background-color: #dc3545;
+    color: white;
+}
+
+.task-edit:hover {
+    background-color: #218838;
+}
+
+.task-delete:hover {
+    background-color: #c82333;
+}
+
+/* Botón de Añadir Tarea */
+.task-add-button {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 10px 15px;
+    font-size: 16px;
+    color: white;
+    background-color: #28a745; /* Verde */
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    text-align: center;
+    transition: background 0.3s ease;
+}
+
+.task-add-button:hover {
+    background-color: #218838; /* Verde oscuro */
+}
+/* Estilos para el formulario de tareas */
+.contenedor-formulario {
+    width: 50%;
+    margin: auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.titulo-formulario {
+    text-align: center;
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.formulario-tarea {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.etiqueta-formulario {
+    font-weight: bold;
+    color: #555;
+}
+
+.input-formulario, .textarea-formulario, .select-formulario {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.textarea-formulario {
+    height: 100px;
+    resize: vertical;
+}
+
+.boton-enviar {
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.boton-enviar:hover {
+    background-color: #0056b3;
+}
+
+/*index view*/
+/* Estilos generales */
+.contenedor-panel {
+    width: 90%;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.titulo-panel {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.descripcion-panel {
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Estilos de las secciones de tareas */
+.tablas-resumen {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.resumen-tareas {
+    flex: 1;
+    min-width: 300px;
+    max-width: 32%;
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.titulo-resumen {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Estilos para las tablas */
+.tabla-resumen {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.encabezado-tarea {
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    text-align: left;
+    font-size: 1rem;
+}
+
+.fila-tarea:nth-child(even) {
+    background: #f2f2f2;
+}
+
+.fila-tarea {
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.id-tarea, .titulo-tarea, .fecha-tarea, .estado-tarea {
+    padding: 10px;
+    font-size: 0.95rem;
+}
+
+.estado-tarea {
+    font-weight: bold;
+}
+
+/* Estilos específicos para cada tabla */
+.resumen-tareas:nth-child(1) .titulo-resumen {
+    color: green;
+}
+
+.resumen-tareas:nth-child(2) .titulo-resumen {
+    color: orange;
+}
+
+.resumen-tareas:nth-child(3) .titulo-resumen {
+    color: red;
+}
+
+.resumen-tareas:nth-child(4) .titulo-resumen {
+    color: rgb(0, 89, 255);
+}
+
+.resumen-tareas:nth-child(5) .titulo-resumen {
+    color: rgb(255, 23, 205);
+}
+
+
+.fila-tarea:hover {
+    background: #ddd;
+}
+
+/*sobreMi View y contacto View*/
+
+/* Estilos generales para todas las páginas */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Estilos para la página de Contacto */
+.contenedor-contacto {
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.titulo-contacto {
+    text-align: center;
+    font-size: 2rem;
+    color: #007bff;
+}
+
+.descripcion-contacto {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.formulario-contacto {
+    display: flex;
+    flex-direction: column;
+}
+
+.etiqueta-contacto {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.input-contacto, .textarea-contacto {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.boton-contacto {
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-contacto:hover {
+    background: #0056b3;
+}
+
+/* Estilos para la página Sobre Mí */
+.contenedor-sobre-mi {
+    width: 80%;
+    max-width: 800px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.titulo-sobre-mi {
+    text-align: center;
+    font-size: 2rem;
+    color: #28a745;
+}
+
+.descripcion-sobre-mi, .historia-sobre-mi, .mision-sobre-mi {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.mensaje-exito {
+    color: green;
+    background-color: #e6ffed;
+    border: 1px solid green;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.mensaje-error {
+    color: red;
+    background-color: #ffe6e6;
+    border: 1px solid red;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+
+/* Footer Styling */
+footer {
+    grid-area: footer; 
+    background-color: #f8f9fa;
+    color: #6c757d;
+    text-align: center;
+    padding: 1rem 2rem;
+    border-top: 1px solid #ddd;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 0;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #888;
+}

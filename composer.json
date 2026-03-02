@@ -1,0 +1,18 @@
+{
+    "name": "sergio-instituto/trabajo-mvc-sergiogr04",
+    "description": "Proyecto Tareas, PHP-MVC",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Sergiogomez\\App\\": "app/",
+            "Sergiogomez\\Lib\\": "lib/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Sergio Gómez",
+            "email": "sgr.s3209@gmail.com"
+        }
+    ],
+    "require": {}
+}
